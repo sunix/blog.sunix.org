@@ -119,7 +119,11 @@ To enable PR previews, add a `SURGE_TOKEN` secret to the repository:
 
 ### Usage
 
-On any pull request, comment `/preview` to trigger a preview build. The bot will:
+On any pull request, comment `/preview` to trigger a preview build. Only the repository owner and collaborators can do this: comments from anyone else are ignored.
+
+The build runs the pull request's code in the same job as `SURGE_TOKEN`, so review the changes of an external contributor before commenting `/preview`.
+
+The bot will:
 - Comment when the build starts
 - Deploy to `https://pr-{number}-sunix-blog-preview.surge.sh`
 - Update the comment with the preview URL when ready

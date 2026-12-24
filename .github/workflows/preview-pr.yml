@@ -15,10 +15,14 @@ concurrency:
 jobs:
   preview:
     runs-on: ubuntu-latest
-    # Run only if it's a /preview comment on a pull request (not an issue)
+    # Run only if it's a /preview comment on a pull request (not an issue), written by
+    # someone with write access. This job builds the PR's code next to SURGE_TOKEN, so an
+    # outsider must not be able to start it. On a personal repository, write access means
+    # the owner or a collaborator.
     if: >
       github.event_name == 'issue_comment' &&
       github.event.issue.pull_request &&
+      contains(fromJSON('["OWNER", "COLLABORATOR"]'), github.event.comment.author_association) &&
       (startsWith(github.event.comment.body, '/preview') || contains(github.event.comment.body, '\n/preview'))
 
     steps:
