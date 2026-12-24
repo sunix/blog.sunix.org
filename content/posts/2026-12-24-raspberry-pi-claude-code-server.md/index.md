@@ -29,9 +29,25 @@ I had another one, with an odd, smaller HDMI connector. That one booted into Kod
 
 Anthropic asks for 4 GB to run Claude Code. The reasonable answer was to stop there. I asked if we could try anyway.
 
+## Preparing the SD card
+
+Kodi had to go, replaced by a Linux with only the basics. Everything happens on the PC, before the Pi even boots:
+
+1. Download [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and install it.
+2. Take the microSD card out of the Pi and plug it into the PC. Flashing erases it, so save anything you want to keep.
+3. In Imager, choose the device: **Raspberry Pi 4**.
+4. Choose the system: **Raspberry Pi OS Lite (64-bit)**. *Lite* means no desktop, which leaves the little memory there is to Claude Code. *64-bit* is required: Claude Code supports ARM64, not 32-bit ARM.
+5. Choose the storage: the microSD card. Check its size, to be sure it isn't another disk.
+6. In the settings, fill in what you need to get in without a screen or a keyboard: a hostname (`raspberry4-agent`), a username and password, the Wi-Fi if there is no Ethernet cable, and above all **enable SSH**.
+7. Write the card.
+
+Step 4 made me hesitate. At first I only saw *Raspberry Pi OS (Legacy, 64-bit) Lite*. Legacy is the previous Debian version. It would have worked, but the current one was there too, I just had to look further in the menus.
+
+Imager also offers Raspberry Pi Connect, for remote access from a browser. ChatGPT suggested leaving it off, since SSH and Tailscale would cover that.
+
 ## Windows offered to format my SD card, and I said yes
 
-Kodi had to go, replaced by Raspberry Pi OS Lite, 64-bit. The flashing ended with an error, Windows offered to format the card, and I accepted. Bad idea: Windows can't read Linux partitions, and the right answer to that question is always "Cancel". After unplugging and replugging it, the card was no longer detected.
+The flashing ended with an error, Windows offered to format the card, and I accepted. Bad idea: Windows can't read Linux partitions, and the right answer to that question is always "Cancel". After unplugging and replugging it, the card was no longer detected.
 
 It wasn't dead. Disk Management showed a "disk 2", RAW, 29.72 GB. That number matters, because `clean` erases the partition table of whichever disk you selected. So check the size first:
 
@@ -43,7 +59,7 @@ clean
 exit
 ```
 
-The second flashing worked, and the Pi answered over SSH:
+I went through Imager again with the same choices, and this time it worked. I put the card back in the Pi, plugged in the power, and it answered over SSH:
 
 ```
 $ uname -m
