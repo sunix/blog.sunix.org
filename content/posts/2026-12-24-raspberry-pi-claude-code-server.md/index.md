@@ -165,6 +165,18 @@ The `trust` line is there because JBang refuses to run code from an unknown URL 
 
 The price is the startup: 6 to 7 seconds for each command on this Pi. That is my best reason to want the native binary fixed.
 
+## A journal I can turn into a blog post
+
+I had a precise use for diderot here: installing my [making-of](https://github.com/sunix/ai-skills/tree/main/skills/documentation/making-of) skill in the project. It makes the agent keep a journal of the work, with the decisions, the dead ends, and the real command outputs. I wanted that journal so I would have content I could easily convert into a blog post.
+
+```
+$ diderot status
+STATE  SKILL      DECLARED  LOCKED                                         INSTALLED  PATH
+ok     making-of  latest    ghcr.io/sunix/skills/making-of:latest (1.7.0)  1.7.0      .claude/skills/making-of
+```
+
+You are reading the result. Claude wrote the journal in French as we went along, including the part that happened in ChatGPT before it was installed, from the conversation I gave it. Then it adapted it into this post and opened the pull request on my blog, with its own GitHub account.
+
 ## The phone on 4G, with Claude at the other end
 
 Back to Tailscale, which connects my machines through a private network without opening a port on my router. After `sudo tailscale up`, it said `Success`. That means the Pi joined my network, not that I can reach it:
@@ -195,4 +207,18 @@ I asked Claude for ideas, and its answer was to build nothing. Claude Code can a
 
 A minute later I was writing to the same session from the app on my phone, with the whole history. This path goes through Anthropic's servers rather than Tailscale, and the Pi opens no port. The two complement each other: the app to talk to Claude, SSH and `tmux` when I need a real terminal.
 
-So the idea holds, on a Pi with less than a quarter of the recommended memory: the agent runs without my PC, and I can reach it from my phone.
+## What I get that I didn't have before
+
+Since then, I have been talking to Claude from my phone. So what is the difference with the usual ways of using Claude Code?
+
+**Compared with starting a session from the phone app.** By default, such a session runs on a machine managed by Anthropic, which can be reclaimed when it is idle. That is convenient, and there is nothing to maintain. Here, the machine is mine:
+
+- it is a real Linux where I install the tools I want, and they are still there the next day;
+- the agent has its own GitHub account, so what it does is signed with its name and limited to what I gave it;
+- I can give it more over time. The next idea is its own mailbox. Its own, not mine: an agent that reads emails also reads what strangers write to it.
+
+**Compared with Claude Code on my PC.** A Pi uses far less power than a PC left on all day, and I don't have to sit in front of a screen. I send a message, put the phone away, and come back to the answer later.
+
+The price is the hardware: one session at a time so far, no heavy builds, and a machine to keep up to date myself.
+
+But the idea holds, on a Pi with less than a quarter of the recommended memory: the agent runs without my PC, and I can reach it from my phone.
