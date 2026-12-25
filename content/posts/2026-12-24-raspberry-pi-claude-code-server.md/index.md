@@ -265,6 +265,17 @@ Error: Workspace not trusted. Please run `claude` in /home/sunix/projects first 
 
 Claude Code wants a human to approve a directory before working in it. It has to be done once, in a terminal: run `claude` in `~/projects`, accept, and quit. Claude wrote the service, but left that approval to me.
 
+That left the real test. I rebooted the Pi, did not log in over SSH, and wrote from the app: "are you there?" Claude answered. I asked it to check that it really was on my Raspberry Pi. In what it found, look at the uptime and the number of users:
+
+```console
+$ uptime
+ 22:52:11 up 19 min,  0 users,  load average: 0.05, 0.01, 0.00
+$ systemctl --user is-active claude-remote
+active
+```
+
+The machine had been up for 19 minutes, nobody had logged in, and the service was running. The old conversation did not come back by itself, since the server opens new ones. But it was still on the SD card, so I asked the new Claude to read it and pick up the work. This paragraph is the result.
+
 ## What I get that I didn't have before
 
 Since then, I have been talking to Claude from my phone. So what is the difference with the usual ways of using Claude Code?
@@ -277,6 +288,6 @@ Since then, I have been talking to Claude from my phone. So what is the differen
 
 **Compared with Claude Code on my PC.** A Pi uses far less power than a PC left on all day, and I don't have to sit in front of a screen. I send a message, put the phone away, and come back to the answer later.
 
-The price is the hardware: one session at a time so far, no heavy builds, and a machine to keep up to date myself.
+The price is the hardware: two conversations at a time at most, no heavy builds, and a machine to keep up to date myself.
 
 But the idea holds, on a Pi with less than a quarter of the recommended memory: the agent runs without my PC, and I can reach it from my phone.
