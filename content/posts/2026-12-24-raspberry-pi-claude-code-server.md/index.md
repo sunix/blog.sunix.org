@@ -2,7 +2,7 @@
 layout: layouts/post.html
 title: "Turning an old Raspberry Pi into a Claude Code server, one prompt at a time"
 date: 2026-12-24
-modified: 2026-12-24
+modified: 2026-12-25
 category: making-of
 tags:
   - AI-Assisted Development
@@ -222,6 +222,48 @@ I asked Claude for ideas, and its answer was to build nothing. Claude Code can a
 ```
 
 A minute later I was writing to the same session from the app on my phone, with the whole history. This path goes through Anthropic's servers rather than Tailscale, and the Pi opens no port. The two complement each other: the app to talk to Claude, SSH and `tmux` when I need a real terminal.
+
+## What happens if the Pi reboots?
+
+The next morning, I asked Claude a simple question from my phone: if I restart the Pi, my `tmux` session disappears, doesn't it? It does, and Claude stops with it. The conversation is saved on the SD card, but Remote Control needs a running Claude on the Pi. After a power cut, the app would have nothing to talk to until I logged in over SSH and started it again.
+
+So Claude has to start with the machine. There is a mode made for this. `claude --remote-control` opens one conversation, while `claude remote-control`, without the dashes, runs a server that waits for me and lets me open new conversations from the app.
+
+That raised another question: in which directory? I had started everything in a hello world project, which is not where I want an agent to live. We chose the parent, `~/projects`, where each repository has its own folder. A `CLAUDE.md` file there gives every new conversation the rules of the house: work from a fork, never merge, keep my email address private, no heavy builds on this machine.
+
+The rest is a small systemd service, in `~/.config/systemd/user/claude-remote.service`. Look at the `ExecStart` line, where `--capacity 2` limits the server to two conversations at a time, because of the memory:
+
+```ini
+[Unit]
+Description=Claude Code Remote Control server
+StartLimitIntervalSec=600
+StartLimitBurst=10
+
+[Service]
+WorkingDirectory=%h/projects
+Environment=PATH=%h/.local/bin:%h/.jbang/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/.local/bin/claude remote-control --name raspberry-projects --capacity 2
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=default.target
+```
+
+Two commands enable it. The second one matters on a server: without it, my user's services wait for me to log in.
+
+```bash
+systemctl --user enable claude-remote
+loginctl enable-linger
+```
+
+The first start failed, and running the command by hand showed why:
+
+```
+Error: Workspace not trusted. Please run `claude` in /home/sunix/projects first to review and accept the workspace trust dialog.
+```
+
+Claude Code wants a human to approve a directory before working in it. It has to be done once, in a terminal: run `claude` in `~/projects`, accept, and quit. Claude wrote the service, but left that approval to me.
 
 ## What I get that I didn't have before
 
