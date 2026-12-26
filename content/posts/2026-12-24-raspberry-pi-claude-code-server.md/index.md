@@ -15,9 +15,15 @@ tags:
 comments: true
 ---
 
-I wanted to run Claude Code agents without having to turn on my computer, and to reach them from anywhere. I had an old Raspberry Pi in a drawer. This is the journal of the day I put the two together, with ChatGPT guiding the installation and Claude Code taking over once it was running on the Pi: a formatted SD card, a native binary that refuses to start, and a web console I didn't have to build.
+I was happy with my GitHub issue-driven development: write an issue, let Copilot work on it, review the pull request. I [told that story here](/posts/building-a-gift-card-management-app-with-github-copilot-my-first-completed-side-project/) last year. All of it worked from my phone, so my side projects moved forward during coffee breaks, or on weekends at the park, with one eye on the kids. I built plenty of projects that way.
 
 <!-- more -->
+
+Then GitHub stopped offering it to me for free. Around that time, I got to try Claude Code through [Sciam](https://www.sciam.fr), my employer. I no longer had my flow, but I could use that account to work on projects like [Vidocq](https://codefloe.com/Vidocq) or [diderot](https://github.com/sunix/diderot).
+
+There was a catch: it kept me at my computer. After a day of client work, sitting down in front of the screen again for side projects was too much. It was wearing me out.
+
+So I wanted my flow back: run Claude Code agents without having to turn on my computer, and reach them from anywhere. I had an old Raspberry Pi in a drawer. This is the journal of the day I put the two together, with ChatGPT guiding the installation and Claude Code taking over once it was running on the Pi: a formatted SD card, a native binary that refuses to start, and a web console I didn't have to build.
 
 ## Two Raspberry Pis, neither the right size
 
