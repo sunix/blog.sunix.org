@@ -33,6 +33,9 @@ The first board was a Pi 3 Model B with 1 GB of RAM. ChatGPT advised against it 
 
 I had another one, with an odd, smaller HDMI connector. That one booted into Kodi, and I didn't know how to get out of it. It turned out to be a Pi 4 Model B, and for a minute it looked good: with 4 or 8 GB, we were done. Then I read its memory: 746 MB. It was the 1 GB model, with soldered RAM, so no upgrade possible.
 
+![My two Raspberry Pis with their cases open, next to a game controller](/images/raspberry-claude-two-pis.jpg)
+*The Pi 3 is on the right. The Pi 4 is at the bottom left, with its two small HDMI ports and a fan in the lid.*
+
 Anthropic asks for 4 GB to run Claude Code. The reasonable answer was to stop there. I asked if we could try anyway.
 
 ## Preparing the SD card
