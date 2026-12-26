@@ -49,7 +49,13 @@ Imager also offers Raspberry Pi Connect, for remote access from a browser. ChatG
 
 The flashing ended with an error, Windows offered to format the card, and I accepted. Bad idea: Windows can't read Linux partitions, and the right answer to that question is always "Cancel". After unplugging and replugging it, the card was no longer detected.
 
-It wasn't dead. Disk Management showed a "disk 2", RAW, 29.72 GB. That number matters, because `clean` erases the partition table of whichever disk you selected. So check the size first:
+It wasn't dead. Disk Management showed a "disk 2", RAW, 29.72 GB. That number matters, because `clean` erases the partition table of whichever disk you selected. So check the size first.
+
+This is where to find it. In this screenshot the card has its partitions, a small FAT32 one that Windows can read, and a large one for which it shows no file system:
+
+![Windows Disk Management, with the 29.72 GB SD card shown as Disk 2](/images/raspberry-claude-disk-management.png)
+
+Then, in a terminal:
 
 ```text
 diskpart
@@ -74,12 +80,20 @@ Two good surprises here. The same board now shows 905 MB instead of 746. And the
 
 ## Claude Code fits in 905 MB
 
-Claude Code installs with one command. Its first job was a hello world, to check that it could create files and run them on the Pi:
+Claude Code installs with one command. On the first start, it asks for a theme, in a terminal on my PC connected to the Pi:
+
+![First start of Claude Code on the Raspberry Pi, over SSH](/images/raspberry-claude-first-start.png)
+
+Its first job was a hello world, to check that it could create files and run them on the Pi:
 
 ```
 $ node index.js
 Hello from Raspberry Pi!
 ```
+
+Node.js wasn't installed, though. Claude tested the program with a temporary copy, then asked me before installing anything on the system:
+
+![Claude Code explains that it tested the hello world with a temporary copy of Node.js](/images/raspberry-claude-hello-world.png)
 
 Does the machine cope? Here is the same measurement a few hours later, with Claude Code at work. Compare the `Swap` line:
 
