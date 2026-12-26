@@ -251,6 +251,10 @@ $ journalctl -u ssh
 21:42:53 raspberry4-agent sshd-session[3789]: Accepted password for sunix from 100.x.x.x port 48832 ssh2
 ```
 
+The Tailscale app on my phone now shows both machines (I masked the addresses):
+
+![The Tailscale app on the phone, connected, listing the phone and raspberry4-agent](/images/raspberry-claude-tailscale-phone.png)
+
 One trap to know about: by default, a machine's authorization expires. Mine would have dropped off the network six months later, possibly while I was away from home. For a server, disable key expiry in the Tailscale console.
 
 ## I was about to build a web console, it already existed
@@ -317,6 +321,10 @@ active
 ```
 
 The machine had been up for 19 minutes, nobody had logged in, and the service was running. The old conversation did not come back by itself, since the server opens new ones. But it was still on the SD card, so I asked the new Claude to read it and pick up the work. This paragraph is the result.
+
+Here is the app on my phone, in French. The Pi is listed as a device, with this conversation, "Blogging from Claude on a Raspberry Pi 4", just below. "Sessions max" means that the limit of two conversations is reached:
+
+![The Claude app on the phone, with raspberry4-agent as a device and its recent sessions](/images/raspberry-claude-app-sessions.png)
 
 ## What I get that I didn't have before
 
