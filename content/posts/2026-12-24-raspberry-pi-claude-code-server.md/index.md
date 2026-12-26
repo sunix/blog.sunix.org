@@ -41,7 +41,13 @@ Kodi had to go, replaced by a Linux with only the basics. Everything happens on 
 6. In the settings, fill in what you need to get in without a screen or a keyboard: a hostname (`raspberry4-agent`), a username and password, the Wi-Fi if there is no Ethernet cable, and above all **enable SSH**.
 7. Write the card.
 
-Step 4 made me hesitate. At first I only saw *Raspberry Pi OS (Legacy, 64-bit) Lite*. Legacy is the previous Debian version. It would have worked, but the current one was there too, I just had to look further in the menus.
+Step 4 made me hesitate. At first I only saw *Raspberry Pi OS (Legacy, 64-bit) Lite*. Legacy is the previous Debian version. It would have worked, but the current one was there too, I just had to look further in the menus. The first list only offers versions with a desktop, so open **Raspberry Pi OS (other)** (my Imager is in French, but the system names are the same):
+
+![Raspberry Pi Imager, with "Raspberry Pi OS (other)" selected in the list of systems](/images/raspberry-claude-imager-other.png)
+
+*Raspberry Pi OS Lite (64-bit)* is the first one in the next list:
+
+![Raspberry Pi Imager, with "Raspberry Pi OS Lite (64-bit)" selected](/images/raspberry-claude-imager-lite.png)
 
 Imager also offers Raspberry Pi Connect, for remote access from a browser. ChatGPT suggested leaving it off, since SSH and Tailscale would cover that.
 
@@ -51,7 +57,7 @@ The flashing ended with an error, Windows offered to format the card, and I acce
 
 It wasn't dead. Disk Management showed a "disk 2", RAW, 29.72 GB. That number matters, because `clean` erases the partition table of whichever disk you selected. So check the size first.
 
-This is where to find it. In this screenshot the card has its partitions, a small FAT32 one that Windows can read, and a large one for which it shows no file system:
+This is where to find it. If I remember correctly, I took this screenshot before the format, so the card still has its partitions, a small FAT32 one that Windows can read, and a large one for which it shows no file system:
 
 ![Windows Disk Management, with the 29.72 GB SD card shown as Disk 2](/images/raspberry-claude-disk-management.png)
 
