@@ -86,7 +86,29 @@ Two good surprises here. The same board now shows 905 MB instead of 746. And the
 
 ## Claude Code fits in 905 MB
 
-Claude Code installs with one command. On the first start, it asks for a theme, in a terminal on my PC connected to the Pi:
+First, over SSH, I updated the system and installed a few tools, including `tmux`, which comes back later:
+
+```bash
+sudo apt update
+sudo apt full-upgrade -y
+sudo apt install -y git curl wget tmux htop jq build-essential ca-certificates
+```
+
+Claude Code itself installs with one command. It goes into `~/.local/bin`, so the second line adds that directory to the `PATH`:
+
+```bash
+curl -fsSL https://claude.ai/install.sh | bash
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && source ~/.bashrc
+```
+
+Then check the installation, and start it:
+
+```bash
+claude --version
+claude
+```
+
+On the first start, it asks for a theme, in a terminal on my PC connected to the Pi:
 
 ![First start of Claude Code on the Raspberry Pi, over SSH](/images/raspberry-claude-first-start.png)
 
