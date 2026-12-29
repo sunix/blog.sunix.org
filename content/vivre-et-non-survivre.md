@@ -188,15 +188,15 @@ Chaque personne paie sa contribution et reçoit le revenu de la dignité :
 
 Exemple **purement illustratif**, avec un taux de 30 % et un revenu de la dignité de 1 000 € par mois :
 
-| Revenu mensuel | Contribution (30 %) | Après contribution | Avec le revenu de la dignité |
+| Revenu mensuel | Contribution (30 %) | Après contribution | Avec le revenu de la dignité |
 | --- | --- | --- | --- |
-| 0 € | 0 € | 0 € | 1 000 € |
-| 1 000 € | 300 € | 700 € | 1 700 € |
-| 1 500 € | 450 € | 1 050 € | 2 050 € |
-| 3 000 € | 900 € | 2 100 € | 3 100 € |
-| 5 000 € | 1 500 € | 3 500 € | 4 500 € |
-| 10 000 € | 3 000 € | 7 000 € | 8 000 € |
-| 50 000 € | 15 000 € | 35 000 € | 36 000 € |
+| 0 € | 0 € | 0 € | 1 000 € |
+| 1 000 € | 300 € | 700 € | 1 700 € |
+| 1 500 € | 450 € | 1 050 € | 2 050 € |
+| 3 000 € | 900 € | 2 100 € | 3 100 € |
+| 5 000 € | 1 500 € | 3 500 € | 4 500 € |
+| 10 000 € | 3 000 € | 7 000 € | 8 000 € |
+| 50 000 € | 15 000 € | 35 000 € | 36 000 € |
 
 Ce système aurait plusieurs caractéristiques :
 
@@ -366,5 +366,19 @@ Nous ne voulons pas que tout le monde vive de la même manière.
 Nous voulons que tout le monde ait le droit de vivre dignement.
 
 **L'économie doit être un moyen au service de l'humanité. Elle ne doit pas être une condition à remplir pour avoir le droit d'exister.**
+
+## À vous de jouer : modélisez cette société avec l'IA
+
+Je pose une idée, pas un modèle terminé. Quel taux permet au système de s'autofinancer ? Quel montant pour le revenu de la dignité ? Qui y gagne, qui y perd ?
+
+**Je vous invite à vous aider de l'IA pour modéliser tout cela, tester vos propres hypothèses et chercher les failles.**
+
+Pour commencer, copiez cette demande dans l'assistant de votre choix, avec le texte de cette page :
+
+> Aide-moi à modéliser cette proposition pour la France : un revenu universel versé à chacun, déduit des retraites, et financé par un taux unique sur les revenus. Pars de données publiques et cite tes sources. Écris un calcul que je peux relire et relancer. Cherche le taux qui équilibre le système pour plusieurs montants, puis montre les gagnants et les perdants selon le revenu et la situation familiale. Indique clairement tes hypothèses, les incertitudes et les arguments contre cette proposition.
+
+Une IA peut se tromper ou inventer des chiffres avec assurance. Demandez-lui un vrai calcul, par exemple avec [OpenFisca](https://openfisca.org), un logiciel libre qui simule les impôts et les aides, et vérifiez les sources.
+
+**Puis partagez vos résultats, avec vos hypothèses, même s'ils contredisent cette proposition.** C'est ainsi que l'idée pourra progresser.
 
 </div>

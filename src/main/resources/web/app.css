@@ -151,6 +151,36 @@ html {
 .dark .prose blockquote {
   border-left-color: rgb(71 85 105);
 }
+/* Tables: spaced columns, and horizontal scroll on narrow screens */
+.prose table {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
+  margin-top: 1.7em;
+  margin-bottom: 1.7em;
+  border-collapse: collapse;
+  line-height: 1.5;
+}
+.prose th, .prose td {
+  padding: 0.6em 1em;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+}
+.prose th {
+  font-weight: 700;
+  vertical-align: bottom;
+  border-bottom-width: 2px;
+}
+@media (max-width: 640px) {
+  .prose table {
+    font-size: 0.875em;
+  }
+  .prose th, .prose td {
+    padding: 0.5em 0.6em;
+  }
+}
 
 /* Preview Banner Styles */
 .preview-banner {
