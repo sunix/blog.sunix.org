@@ -56,6 +56,9 @@
 <main class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 min-h-screen">
   <div class="py-10">
     {#insert /}
+    {#if page.data.pageComments??}
+    {#include partials/comments.html /}
+    {/if}
   </div>
 </main>
 
