@@ -20,7 +20,7 @@ Je ne cherche pas un compromis entre deux idéologies. Je voudrais prendre deux 
 - La sécurité matérielle pour tous.
 - La liberté économique et la récompense de l'effort individuel.
 
-Je ne veux ni d'une société où l'État doit redistribuer en permanence pour réparer les dégâts de l'économie, ni d'une société où l'on accepte que certains soient sacrifiés au nom de la liberté économique.
+Je ne veux pas d'une société où l'on attend que les gens soient en difficulté pour les aider, avec une aide différente pour chaque situation : chômage, pauvreté, reconversion. Je ne veux pas non plus d'une société où l'on accepte que certains soient sacrifiés au nom de la liberté économique.
 
 **Je propose de changer les règles du jeu.**
 
