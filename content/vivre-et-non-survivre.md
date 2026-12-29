@@ -3,6 +3,7 @@ layout: main
 title: "Vivre, et non survivre"
 description: "Garantir la dignité de tous et libérer les ambitions de chacun : une proposition personnelle pour le débat de 2027."
 noindex: true
+comments: true
 ---
 
 <div lang="fr" class="prose prose-slate dark:prose-invert max-w-none">
@@ -386,6 +387,6 @@ Pour commencer, copiez cette demande dans l'assistant de votre choix, avec le te
 
 Une IA peut se tromper ou inventer des chiffres avec assurance. Demandez-lui un vrai calcul, par exemple avec [OpenFisca](https://openfisca.org), un logiciel libre qui simule les impôts et les aides, et vérifiez les sources.
 
-**Puis partagez vos résultats, avec vos hypothèses, même s'ils contredisent cette proposition.** C'est ainsi que l'idée pourra progresser.
+**Puis partagez vos résultats en commentaire ci-dessous, avec vos hypothèses, même s'ils contredisent cette proposition.** C'est ainsi que l'idée pourra progresser.
 
 </div>
