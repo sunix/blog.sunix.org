@@ -282,6 +282,13 @@ Il faut distinguer le socle individuel et les situations particulières. Une per
 
 La simplification du système ne doit pas faire disparaître ces protections.
 
+### Que devient l'assurance chômage ?
+
+Je n'ai pas d'avis tranché. Je vois deux pistes :
+
+- **La garder**, en déduisant le revenu de la dignité de l'allocation, comme pour les retraites. Ceux qui perdent un bon salaire resteraient mieux protégés, mais le système serait moins simple.
+- **La supprimer**, puisque le socle est garanti à tous. Ce serait plus simple et moins coûteux, mais la chute de revenu serait plus forte pour ceux qui touchent aujourd'hui une allocation supérieure au socle.
+
 ### Peut-on supprimer le SMIC ?
 
 C'est une conséquence possible de ce modèle, mais elle mérite un débat à part entière.
