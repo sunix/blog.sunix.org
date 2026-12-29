@@ -13,93 +13,357 @@ noindex: true
 
 *Texte personnel, sans lien avec un candidat ou un parti. C'est une première version : le financement n'est pas encore chiffré. Rédigé avec l'aide d'une IA à partir de mes idées.*
 
-## Le faux choix
+## Et si nous prenions le meilleur des deux mondes ?
 
-Le débat politique français oppose souvent deux visions.
+Je ne cherche pas un compromis entre deux idéologies. Je voudrais prendre deux objectifs généralement opposés dans le débat politique et les rendre compatibles :
 
-**À droite, la liberté économique.** Entreprendre, investir, innover et travailler créent de la richesse, et on ne peut pas redistribuer durablement une richesse que l'on ne produit pas. Mais que fait-on de ceux qui ne trouvent pas leur place dans cette économie ?
+- La sécurité matérielle pour tous.
+- La liberté économique et la récompense de l'effort individuel.
 
-**À gauche, la solidarité.** La richesse produite doit bénéficier à tous et personne ne doit être abandonné. Mais comment la financer durablement, garder l'envie d'entreprendre et de travailler, et éviter un système d'aides trop complexe ?
+Je ne veux ni d'une société où l'État doit redistribuer en permanence pour réparer les dégâts de l'économie, ni d'une société où l'on accepte que certains soient sacrifiés au nom de la liberté économique.
 
-Ces deux portraits sont simplifiés, mais ils posent la question : pourquoi faudrait-il accepter la précarité pour préserver la liberté économique, ou limiter cette liberté pour garantir la dignité ?
+**Je propose de changer les règles du jeu.**
 
-**Et si nous prenions le meilleur des deux mondes ?**
+## 1. Le constat : deux visions de la société qui s'opposent
 
-## Détruire la misère
+Depuis longtemps, le débat politique français est structuré autour de deux grandes visions économiques. Je les résume ici à grands traits.
 
-Le 9 juillet 1849, Victor Hugo déclare à l'Assemblée nationale :
+### À droite : la liberté économique comme moteur du progrès
+
+La vision libérale repose sur plusieurs convictions :
+
+- La liberté d'entreprendre permet de créer de la richesse.
+- L'investissement permet de développer les entreprises et l'économie.
+- Le travail doit être récompensé.
+- La concurrence et l'innovation favorisent le progrès.
+- Les entrepreneurs doivent pouvoir prendre des risques et récolter les fruits de leur réussite.
+- La fiscalité ne doit pas décourager ceux qui produisent, investissent et créent des emplois.
+
+Cette vision considère que la création de richesse est indispensable pour améliorer collectivement notre niveau de vie. Et elle a une logique : on ne peut pas redistribuer durablement une richesse que l'on ne produit pas.
+
+Mais elle présente une limite majeure.
+
+**Que fait-on de ceux qui ne parviennent pas à trouver leur place dans cette économie ?**
+
+Que fait-on de ceux qui perdent leur emploi, de ceux qui ne peuvent pas travailler, de ceux dont les compétences ne sont plus recherchées, de ceux qui n'ont pas eu les mêmes chances ?
+
+Peut-on réellement accepter que des êtres humains vivent dans la rue, aient faim ou renoncent à se soigner dans un pays aussi développé que la France ?
+
+### À gauche : la solidarité comme fondement de la société
+
+La vision sociale considère que la richesse produite doit bénéficier à tous et que la collectivité doit protéger ceux qui sont dans les situations les plus difficiles. Elle défend notamment :
+
+- La redistribution des richesses.
+- La protection sociale.
+- Les services publics.
+- La réduction des inégalités.
+- La protection des travailleurs.
+- Une fiscalité plus importante sur les revenus et patrimoines élevés.
+
+Cette vision part d'une préoccupation profondément humaine : personne ne devrait être abandonné par la société.
+
+Mais elle rencontre également des questions difficiles. Comment financer durablement cette solidarité ? Jusqu'où peut-on augmenter les prélèvements sans modifier les comportements économiques ? Comment conserver des incitations suffisantes à investir, entreprendre et travailler davantage ?
+
+Et surtout, comment éviter de construire un système tellement complexe que l'énergie collective est consacrée à gérer les aides, les conditions d'éligibilité et les exceptions plutôt qu'à améliorer concrètement la vie des gens ?
+
+### Le problème : nous sommes enfermés dans un faux choix
+
+D'un côté, on met en avant la création de richesse, parfois au détriment de la sécurité individuelle.
+
+De l'autre, on met en avant la redistribution, avec le risque de complexifier et de contraindre les mécanismes de création de richesse.
+
+Pourquoi faudrait-il choisir ?
+
+Pourquoi faudrait-il accepter la précarité pour préserver la liberté économique ?
+
+Pourquoi faudrait-il limiter la liberté économique pour garantir la dignité humaine ?
+
+**Et si nous pouvions garantir la sécurité de tous tout en libérant les capacités économiques de chacun ?**
+
+## 2. Le point de départ : une question de civilisation
+
+Le 9 juillet 1849, à l'Assemblée nationale, Victor Hugo prononce son discours *Détruire la misère*. Il y dit notamment :
 
 > « Je ne suis pas, messieurs, de ceux qui croient qu'on peut supprimer la souffrance en ce monde ; la souffrance est une loi divine ; mais je suis de ceux qui pensent et qui affirment qu'on peut détruire la misère. »
 
-Et il ajoute :
+Et il ajoute cette phrase remarquable :
 
 > « […] tant que le possible n'est pas fait, le devoir n'est pas rempli. »
 
+Il décrit des familles entières vivant dans des conditions épouvantables à Paris, et un homme mort de faim après six jours sans manger.
+
 Source : [Assemblée nationale, discours du 9 juillet 1849](https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/victor-hugo-9-juillet-1849).
 
-Oublions un instant l'argent. Sommes-nous techniquement capables de nourrir, loger, soigner et éduquer toute la population ? Je pense que oui. Les ressources ne sont pas illimitées, et il y a des contraintes de personnel, de territoire, d'organisation et d'environnement. Mais nous avons les connaissances et les capacités pour nous donner cet objectif.
+Cette réflexion est toujours d'actualité, et je partage cette conviction : il est insupportable qu'un être humain puisse mourir de faim ou de froid dans une société qui possède les connaissances et les moyens matériels de répondre à ses besoins.
 
-**Nous confondons parfois l'incapacité de payer avec l'incapacité de produire.** Ce sont deux problèmes différents.
+Je voudrais donc poser une question préalable à toute discussion budgétaire :
 
-## Ma proposition : trois règles
+**Oublions un instant la question de l'argent. Sommes-nous techniquement capables de nourrir, loger, soigner et éduquer toute la population française ?**
 
-### 1. Un revenu de la dignité
+- Sommes-nous capables de produire suffisamment de nourriture ?
+- Sommes-nous capables de construire et de rénover suffisamment de logements ?
+- Avons-nous les connaissances médicales pour soigner tout le monde ?
+- Avons-nous les enseignants, les écoles et les connaissances nécessaires pour éduquer tous les enfants ?
+- Sommes-nous capables de fournir de l'eau, de l'énergie et des infrastructures à toute la population ?
 
-Chaque personne reçoit un revenu universel, individuel et inconditionnel, qui couvre ses besoins fondamentaux. Salarié, entrepreneur, étudiant ou sans emploi : tout le monde le reçoit.
+Je pense que oui.
 
-Il ne s'agit pas de rendre tout le monde riche, mais de faire en sorte que perdre son emploi ne signifie plus perdre de quoi se loger et manger.
+Cela ne signifie pas que tout est immédiatement disponible, ni que les ressources sont illimitées. Il y a des contraintes de personnel, de territoire, de matières premières, d'organisation et d'environnement. Mais nous avons les connaissances et les capacités techniques pour nous donner cet objectif.
 
-### 2. Une liberté économique réelle
+Alors pourquoi ne parvenons-nous pas à garantir ces besoins ?
 
-Avec ce socle, on peut aller plus loin dans la liberté d'entreprendre, d'investir, d'embaucher, de négocier les salaires, de mettre fin à un contrat dans un cadre simplifié, et de faire fortune.
+La réponse qui revient systématiquement est : comment financer tout cela ? Et c'est précisément là que je voudrais remettre en question notre raisonnement.
 
-Des protections restent nécessaires contre les abus, les discriminations, les accidents du travail et les rapports de force déséquilibrés.
+Nous avons construit un système dans lequel l'accès aux ressources dépend de l'argent. Ce système est très efficace pour organiser une grande partie des échanges, encourager l'investissement et développer l'économie. Mais il n'a pas pour objectif intrinsèque de garantir à chaque individu les conditions de sa survie.
 
-**L'employeur ne serait plus le garant de la survie de son salarié, et le salarié ne serait plus prisonnier de son emploi.**
+Nous finissons donc par accepter qu'une personne puisse manquer de nourriture alors que de la nourriture est produite, ne pas avoir de logement alors que des logements existent, ou ne pas accéder aux soins alors que les compétences médicales existent.
 
-### 3. Une contribution au même taux pour tous
+**Nous confondons parfois l'incapacité de payer avec l'incapacité de produire.**
 
-Chacun contribue avec le même taux, quel que soit son revenu, et reçoit le même revenu de la dignité.
+Ce sont pourtant deux problèmes différents.
 
-Revenu disponible = revenu × (1 − taux) + revenu de la dignité
+## 3. La proposition : prendre le meilleur des deux mondes
 
-Le taux reste à définir. Le principe : le fixer au niveau où le système s'autofinance, quitte à aller jusqu'à 40 %, voire 50 %.
+Plutôt que d'opposer davantage les modèles économiques, je propose de les faire cohabiter : un modèle hybride qui garantit la sécurité fondamentale de tous tout en libérant les mécanismes de création de richesse.
+
+Il reposerait sur trois règles simples.
+
+### Règle 1 : un revenu de la dignité
+
+Chaque personne bénéficie d'un revenu universel, individuel et inconditionnel. Je l'appelle le **revenu de la dignité**.
+
+Ce revenu doit permettre à chacun de couvrir ses besoins fondamentaux et de ne plus être obligé de lutter quotidiennement pour survivre.
+
+Il ne s'agit pas de rendre tout le monde riche. Il s'agit de faire en sorte que personne ne soit pauvre au point de ne plus pouvoir vivre dignement.
+
+Ce revenu serait versé indépendamment :
+
+- De la situation professionnelle.
+- Du niveau de qualification.
+- Du patrimoine.
+- Du fait de travailler ou non.
+- De la volonté de créer une entreprise ou de reprendre des études.
+
+Un salarié le reçoit. Un entrepreneur le reçoit. Un étudiant le reçoit. Une personne sans emploi le reçoit. Une personne qui choisit de ne pas travailler le reçoit.
+
+Pour les retraités, il serait déduit de la pension au lieu de s'y ajouter.
+
+Il ne serait pas une récompense pour une activité. Il serait un droit fondamental.
+
+Et surtout, perdre son emploi ne signifierait plus perdre les moyens de payer son loyer, de manger ou de subvenir aux besoins de ses enfants.
+
+### Règle 2 : une liberté économique réelle
+
+En contrepartie de cette sécurité fondamentale, nous pouvons aller beaucoup plus loin dans la liberté économique. Je propose de libérer les mécanismes de l'entreprise et du travail :
+
+- Liberté d'entreprendre et de créer une entreprise.
+- Liberté d'investir et de prendre des risques.
+- Liberté d'embaucher.
+- Liberté de fixer les rémunérations par accord entre employeur et salarié.
+- Liberté de faire évoluer les salaires en fonction de la valeur, des compétences et des résultats.
+- Possibilité de mettre fin à une collaboration professionnelle selon un cadre légal simplifié.
+- Liberté de développer son patrimoine et de faire fortune.
+
+L'objectif est que le travail supplémentaire, la prise de risque et la création de richesse soient réellement récompensés.
+
+Le salaire minimum légal pourrait ainsi être repensé, puisque le revenu de la dignité constituerait déjà un socle indépendant de l'emploi.
+
+Il faudrait toutefois conserver des protections contre les abus, la discrimination, les accidents du travail et les rapports de force déséquilibrés. La liberté contractuelle ne signifie pas que deux personnes disposent du même pouvoir de négociation.
+
+Mais le changement fondamental serait celui-ci :
+
+**Un employeur ne serait plus le garant de la survie de son salarié. Et un salarié ne serait plus prisonnier de son emploi pour survivre.**
+
+C'est une transformation importante de la relation au travail.
+
+### Règle 3 : une contribution proportionnelle aux revenus
+
+Je ne souhaite pas une fiscalité dans laquelle le taux augmente avec le revenu. Je propose un taux unique de contribution, quel que soit le montant des revenus.
+
+**Ce taux reste à définir.** Le principe : le fixer au niveau où le système s'autofinance, quitte à aller jusqu'à 40 %, voire 50 %.
+
+Chaque personne paie sa contribution et reçoit le revenu de la dignité :
+
+**Revenu disponible = revenu × (1 − taux) + revenu de la dignité**
 
 Exemple **purement illustratif**, avec un taux de 30 % et un revenu de la dignité de 1 000 € par mois :
 
-| Revenu mensuel | Contribution | Revenu de la dignité | Disponible |
+| Revenu mensuel | Contribution (30 %) | Après contribution | Avec le revenu de la dignité |
 | --- | --- | --- | --- |
-| 0 € | 0 € | 1 000 € | 1 000 € |
-| 1 000 € | 300 € | 1 000 € | 1 700 € |
-| 3 000 € | 900 € | 1 000 € | 3 100 € |
-| 5 000 € | 1 500 € | 1 000 € | 4 500 € |
-| 10 000 € | 3 000 € | 1 000 € | 8 000 € |
+| 0 € | 0 € | 0 € | 1 000 € |
+| 1 000 € | 300 € | 700 € | 1 700 € |
+| 1 500 € | 450 € | 1 050 € | 2 050 € |
+| 3 000 € | 900 € | 2 100 € | 3 100 € |
+| 5 000 € | 1 500 € | 3 500 € | 4 500 € |
+| 10 000 € | 3 000 € | 7 000 € | 8 000 € |
+| 50 000 € | 15 000 € | 35 000 € | 36 000 € |
 
-Le taux est unique, mais l'ensemble reste redistributif : dans cet exemple, on reçoit plus que l'on ne verse jusqu'à environ 3 333 € par mois.
+Ce système aurait plusieurs caractéristiques :
 
-## Ce que cela changerait
+- Le taux de contribution serait identique pour tous.
+- Chaque euro de revenu supplémentaire conserverait la même proportion après contribution.
+- Il n'y aurait pas de tranche supérieure avec un taux marginal plus élevé.
+- Les revenus supplémentaires seraient toujours financièrement intéressants.
+- La contribution serait directement liée au financement du socle universel.
 
-- **Pour les salariés :** pouvoir quitter un emploi qui ne convient plus, et toujours gagner plus en travaillant plus. Les métiers pénibles devraient mieux payer ou offrir de meilleures conditions.
-- **Pour les entreprises :** adapter plus facilement leurs effectifs. Créer une entreprise serait moins risqué.
-- **Pour la société :** des reconversions plus faciles, et plus de temps pour les proches, l'associatif ou la création.
-- **Face à l'intelligence artificielle :** si l'on produit autant avec moins de travail, cela devrait être une bonne nouvelle, à condition que les gains ne profitent pas qu'aux propriétaires des technologies et du capital.
+Même avec un taux identique, le système complet resterait redistributif. Une personne qui gagne peu reçoit plus qu'elle ne contribue ; une personne qui gagne beaucoup contribue davantage en valeur absolue. Dans cet exemple, l'équilibre se situe autour de 3 333 € par mois.
 
-Ce sont des effets espérés, pas des résultats démontrés.
+C'est une redistribution par un montant universel identique, plutôt que par une augmentation du taux d'imposition avec le revenu.
 
-## Les questions ouvertes
+## 4. Ce que cela changerait concrètement
 
-- **Le montant et le taux.** Le taux doit permettre au système de s'autofinancer ; il reste à calculer. Ordre de grandeur : 1 000 € par mois pour [69,1 millions d'habitants](https://www.insee.fr/fr/statistiques/8719824) (Insee, 1er janvier 2026) représentent environ 829 milliards d'euros bruts par an, soit près de 28 % d'un [PIB de 2 991 milliards](https://www.insee.fr/fr/statistiques/8996855) (Insee, 2025). Le coût net serait plus bas, selon les aides remplacées et le montant versé aux enfants.
-- **Les retraites.** Le revenu de la dignité serait déduit des pensions, au lieu de s'y ajouter. Les modalités restent à préciser.
-- **L'assiette.** Salaires, revenus du capital, loyers, plus-values : que taxe-t-on ? Et que deviennent la TVA et les cotisations sociales ?
-- **Les services publics.** Santé et éducation sont-elles financées par la même contribution ou à part ?
-- **Les situations particulières.** Le handicap et la dépendance demandent des aides en plus du socle.
-- **Le SMIC.** Peut-on le repenser sans laisser des employeurs imposer des salaires très bas ?
-- **Le licenciement.** Jusqu'où simplifier sans affaiblir la protection contre les abus ?
-- **Argent ou services ?** Le socle doit-il être entièrement versé en argent, ou en partie garanti sous forme de services, comme un logement de base ?
+Ce sont les effets que j'espère, pas des résultats démontrés.
 
-## Ma conviction
+### Le travail changerait de nature
 
-Je ne veux pas que tout le monde vive de la même manière. Je veux que tout le monde ait le droit de vivre dignement.
+Aujourd'hui, beaucoup de personnes travaillent avant tout parce qu'elles n'ont pas le choix : elles doivent payer leur loyer, leurs factures et leur alimentation.
+
+Dans ce nouveau système, elles auraient toujours intérêt à travailler pour améliorer leur niveau de vie, mais elles ne seraient plus contraintes d'accepter n'importe quelles conditions pour survivre.
+
+**Pour les salariés :**
+
+- Un emploi ne serait plus une condition de survie.
+- Un salarié pourrait quitter un emploi qui ne lui convient plus.
+- Un travail pénible ou peu attractif devrait proposer une rémunération ou des conditions suffisamment intéressantes pour attirer des candidats.
+- Travailler davantage permettrait d'augmenter directement son niveau de vie.
+
+**Pour les entreprises :**
+
+- Les entreprises pourraient adapter plus facilement leurs effectifs à leur activité.
+- Les entrepreneurs pourraient prendre davantage de risques.
+- Les rémunérations pourraient être davantage négociées.
+- La création d'entreprise serait moins risquée pour quelqu'un qui ne risque plus de perdre tous ses moyens de subsistance.
+
+**Pour la société :**
+
+- Les périodes de chômage ne seraient plus nécessairement synonymes de précarité.
+- Les reconversions professionnelles seraient facilitées.
+- Les personnes pourraient consacrer du temps à leurs enfants ou à leurs proches.
+- Les activités bénévoles, artistiques ou associatives pourraient se développer.
+- La disparition de certains métiers ne serait plus nécessairement vécue comme une catastrophe individuelle.
+
+### Et face à l'intelligence artificielle ?
+
+C'est un point particulièrement important pour les prochaines décennies.
+
+L'IA et la robotisation vont transformer le marché du travail. Certains métiers vont disparaître, d'autres vont évoluer et de nouveaux vont apparaître. Nous ne savons pas précisément à quelle vitesse ni dans quelles proportions.
+
+Mais pourquoi considérer systématiquement la disparition d'un emploi comme une catastrophe ?
+
+Si une technologie permet de produire autant avec moins de travail humain, cela devrait être une bonne nouvelle pour l'humanité. Nous pourrions produire davantage, travailler moins et consacrer plus de temps à autre chose.
+
+À condition, évidemment, que les gains de productivité ne soient pas concentrés uniquement entre les mains des propriétaires des technologies et du capital.
+
+Le revenu de la dignité permettrait justement de dissocier une partie des moyens d'existence de la détention d'un emploi.
+
+## 5. Les questions économiques à résoudre
+
+Pour que le projet soit crédible, plusieurs points restent à travailler.
+
+### Le taux unique : comment le calculer ?
+
+Il faut partir du coût du revenu de la dignité, du nombre de bénéficiaires, des recettes existantes et des dépenses sociales que le dispositif remplacerait.
+
+Un ordre de grandeur : 1 000 € par mois pour [69,1 millions d'habitants](https://www.insee.fr/fr/statistiques/8719824) (Insee, 1er janvier 2026) représentent environ 829 milliards d'euros bruts par an, soit près de 28 % d'un [PIB de 2 991 milliards](https://www.insee.fr/fr/statistiques/8996855) (Insee, 2025).
+
+Le coût net serait plus bas : il dépend des aides remplacées, de la part déduite des retraites et du montant versé aux enfants.
+
+Il faudra aussi décider si les services universels, comme la santé et l'éducation, sont financés par cette même contribution ou par un budget distinct.
+
+### Sur quels revenus ?
+
+Il faudra définir précisément l'assiette : salaires, revenus indépendants, revenus du capital, loyers, plus-values, etc. Sans cela, les contribuables pourraient simplement déplacer leurs revenus vers les catégories les moins taxées.
+
+Le taux unique ne décrit pas non plus toute la fiscalité : il faudra étudier ce que deviennent les cotisations sociales, la TVA et les prestations existantes.
+
+### Le revenu de la dignité doit-il être le seul revenu garanti ?
+
+Il faut distinguer le socle individuel et les situations particulières. Une personne handicapée, une personne dépendante ou une famille ayant des besoins spécifiques peut avoir besoin de ressources supplémentaires.
+
+La simplification du système ne doit pas faire disparaître ces protections.
+
+### Peut-on supprimer le SMIC ?
+
+C'est une conséquence possible de ce modèle, mais elle mérite un débat à part entière.
+
+Le SMIC protège aujourd'hui les travailleurs. Le revenu de la dignité ne remplace pas automatiquement cette protection : un employeur pourrait proposer une rémunération très basse à quelqu'un qui n'a pas les moyens de négocier. Il faudrait donc déterminer les garanties minimales nécessaires, même avec une plus grande liberté contractuelle.
+
+### La liberté de licencier doit-elle être totale ?
+
+Si perdre son emploi ne signifie plus perdre sa sécurité matérielle, on peut simplifier considérablement les règles de rupture du contrat de travail.
+
+Mais il faut maintenir des protections contre les licenciements discriminatoires, les représailles et les abus. La sécurité de l'individu ne doit pas reposer uniquement sur le revenu universel.
+
+### De l'argent, ou aussi des services ?
+
+Le revenu de la dignité doit-il être entièrement versé en argent, que chacun dépense librement, ou combiné à des services essentiels garantis, comme un logement de base ? Cette distinction change profondément le financement et l'organisation du modèle.
+
+## 6. Le véritable changement de paradigme
+
+| Société actuelle | Société proposée |
+| --- | --- |
+| Le travail donne accès aux moyens de vivre | Le droit de vivre est garanti |
+| Le chômage peut conduire à la précarité | Le chômage devient une transition possible |
+| La solidarité intervient pour réparer les situations de pauvreté | La dignité est garantie en amont |
+| L'impôt progressif redistribue les revenus | Une contribution proportionnelle finance un socle universel |
+| L'emploi est souvent une nécessité | L'emploi est aussi un choix et un moyen de réalisation |
+| Le progrès technologique menace certains emplois | Le progrès doit permettre de libérer du temps humain |
+
+Il ne s'agit pas de promettre une société sans difficultés, sans inégalités ou sans conflits.
+
+Il s'agit de garantir que personne ne tombe sous un seuil de dignité, tout en permettant à ceux qui veulent aller plus loin de le faire.
+
+## 7. Le manifeste : vivre, et non survivre
+
+**Pourquoi faudrait-il choisir entre solidarité et liberté ?**
+
+Depuis des décennies, le débat politique oppose deux visions de la société.
+
+L'une défend la liberté économique, l'entrepreneuriat, l'investissement et la récompense du travail. L'autre défend la solidarité, la redistribution des richesses et la protection des plus fragiles.
+
+Il est temps de dépasser cette opposition.
+
+Nous refusons une société dans laquelle certains doivent vivre dans la rue, avoir faim ou renoncer à se soigner alors que nous disposons collectivement des connaissances et des capacités nécessaires pour répondre à ces besoins.
+
+Nous refusons également une société qui découragerait l'initiative, l'investissement, le travail et la création de richesse.
+
+**Prenons le meilleur des deux mondes.**
+
+### Garantir la dignité
+
+Chaque personne bénéficie d'un revenu universel, le revenu de la dignité, lui permettant de vivre sans avoir à lutter pour sa survie.
+
+Se nourrir, se loger, se soigner et accéder à l'éducation ne doivent plus dépendre exclusivement de la situation professionnelle ou financière de chacun.
+
+### Libérer l'économie
+
+Chacun reste libre de travailler, d'entreprendre, d'investir, de créer une entreprise, d'embaucher et de réussir.
+
+Nous voulons une économie qui récompense réellement l'effort, les compétences, l'innovation et la prise de risque.
+
+Les salaires doivent permettre à ceux qui travaillent d'améliorer leur niveau de vie et de profiter des fruits de leur travail.
+
+### Simplifier la contribution collective
+
+Nous proposons une contribution proportionnelle aux revenus, fondée sur un taux unique, calculé pour financer le revenu de la dignité et les missions collectives définies par la société.
+
+Chacun contribue selon ses revenus, avec la même proportion, sans multiplier les tranches et les mécanismes complexes.
+
+### Faire du progrès une opportunité
+
+L'automatisation et l'intelligence artificielle doivent permettre à l'humanité de produire davantage et de consacrer moins de temps aux tâches nécessaires.
+
+La disparition d'un métier ne doit plus signifier la perte de sa dignité ou de ses moyens de subsistance.
+
+### Notre conviction est simple
+
+Nous n'avons pas besoin de choisir entre une société qui récompense la réussite et une société qui protège les plus fragiles.
+
+Nous pouvons construire une société dans laquelle chacun dispose de la sécurité nécessaire pour vivre, et de la liberté nécessaire pour réussir.
+
+Nous ne voulons pas que tout le monde vive de la même manière.
+
+Nous voulons que tout le monde ait le droit de vivre dignement.
 
 **L'économie doit être un moyen au service de l'humanité. Elle ne doit pas être une condition à remplir pour avoir le droit d'exister.**
 
