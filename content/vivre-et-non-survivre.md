@@ -82,7 +82,7 @@ Pourquoi faudrait-il limiter la liberté économique pour garantir la dignité h
 
 ## 2. Le point de départ : une question de civilisation
 
-Le 9 juillet 1849, à l'Assemblée nationale, Victor Hugo prononce son discours *Détruire la misère*. Il y dit notamment :
+Le 9 juillet 1849, à l'Assemblée nationale, Victor Hugo prononce son discours « Détruire la misère ». Il y dit notamment :
 
 > « Je ne suis pas, messieurs, de ceux qui croient qu'on peut supprimer la souffrance en ce monde ; la souffrance est une loi divine ; mais je suis de ceux qui pensent et qui affirment qu'on peut détruire la misère. »
 
@@ -146,7 +146,7 @@ Ce revenu serait versé indépendamment :
 
 Un salarié le reçoit. Un entrepreneur le reçoit. Un étudiant le reçoit. Une personne sans emploi le reçoit. Une personne qui choisit de ne pas travailler le reçoit.
 
-Pour les retraités, il serait déduit de la pension au lieu de s'y ajouter.
+Pour les retraités, il viendrait en déduction de la pension, plutôt que de s'y ajouter.
 
 Il ne serait pas une récompense pour une activité. Il serait un droit fondamental.
 
@@ -154,7 +154,7 @@ Et surtout, perdre son emploi ne signifierait plus perdre les moyens de payer so
 
 ### Règle 2 : une liberté économique réelle
 
-En contrepartie de cette sécurité fondamentale, nous pouvons aller beaucoup plus loin dans la liberté économique. Je propose de libérer les mécanismes de l'entreprise et du travail :
+En contrepartie de cette sécurité fondamentale, nous pouvons aller beaucoup plus loin dans la liberté économique. Concrètement, il s'agirait d'assouplir les règles qui encadrent l'entreprise et le travail :
 
 - Liberté d'entreprendre et de créer une entreprise.
 - Liberté d'investir et de prendre des risques.
@@ -168,7 +168,7 @@ L'objectif est que le travail supplémentaire, la prise de risque et la créatio
 
 Le salaire minimum légal pourrait ainsi être repensé, puisque le revenu de la dignité constituerait déjà un socle indépendant de l'emploi.
 
-Il faudrait toutefois conserver des protections contre les abus, la discrimination, les accidents du travail et les rapports de force déséquilibrés. La liberté contractuelle ne signifie pas que deux personnes disposent du même pouvoir de négociation.
+Des protections resteraient toutefois nécessaires contre les abus, la discrimination, les accidents du travail et les rapports de force déséquilibrés. La liberté contractuelle ne signifie pas que deux personnes disposent du même pouvoir de négociation.
 
 Mais le changement fondamental serait celui-ci :
 
@@ -178,9 +178,9 @@ C'est une transformation importante de la relation au travail.
 
 ### Règle 3 : une contribution proportionnelle aux revenus
 
-Je ne souhaite pas une fiscalité dans laquelle le taux augmente avec le revenu. Je propose un taux unique de contribution, quel que soit le montant des revenus.
+Je ne souhaite pas une fiscalité dans laquelle le taux augmente avec le revenu. Je défends un taux unique de contribution, quel que soit le montant des revenus.
 
-**Ce taux reste à définir.** Le principe : le fixer au niveau où le système s'autofinance, quitte à aller jusqu'à 40 %, voire 50 %.
+**Ce taux reste à définir.** Le principe : le fixer à un niveau permettant au système de s'autofinancer, quitte à aller jusqu'à 40 %, voire 50 %.
 
 Chaque personne paie sa contribution et reçoit le revenu de la dignité :
 
@@ -208,11 +208,11 @@ Ce système aurait plusieurs caractéristiques :
 
 Même avec un taux identique, le système complet resterait redistributif. Une personne qui gagne peu reçoit plus qu'elle ne contribue ; une personne qui gagne beaucoup contribue davantage en valeur absolue. Dans cet exemple, l'équilibre se situe autour de 3 333 € par mois.
 
-C'est une redistribution par un montant universel identique, plutôt que par une augmentation du taux d'imposition avec le revenu.
+Il s'agit d'une redistribution fondée sur le versement d'un montant identique à tous, plutôt que sur une augmentation du taux d'imposition avec le revenu.
 
 ## 4. Ce que cela changerait concrètement
 
-Ce sont les effets que j'espère, pas des résultats démontrés.
+Ce sont les effets que j'en espère, et non des résultats démontrés.
 
 ### Le travail changerait de nature
 
@@ -225,7 +225,7 @@ Dans ce nouveau système, elles auraient toujours intérêt à travailler pour a
 - Un emploi ne serait plus une condition de survie.
 - Un salarié pourrait quitter un emploi qui ne lui convient plus.
 - Un travail pénible ou peu attractif devrait proposer une rémunération ou des conditions suffisamment intéressantes pour attirer des candidats.
-- Travailler davantage permettrait d'augmenter directement son niveau de vie.
+- Travailler davantage leur permettrait d'augmenter directement leur niveau de vie.
 
 **Pour les entreprises :**
 
@@ -272,9 +272,9 @@ Il faudra aussi décider si les services universels, comme la santé et l'éduca
 
 ### Sur quels revenus ?
 
-Il faudra définir précisément l'assiette : salaires, revenus indépendants, revenus du capital, loyers, plus-values, etc. Sans cela, les contribuables pourraient simplement déplacer leurs revenus vers les catégories les moins taxées.
+L'assiette doit être définie précisément : salaires, revenus indépendants, revenus du capital, loyers, plus-values, etc. Sans cela, les contribuables pourraient simplement déplacer leurs revenus vers les catégories les moins taxées.
 
-Le taux unique ne décrit pas non plus toute la fiscalité : il faudra étudier ce que deviennent les cotisations sociales, la TVA et les prestations existantes.
+Le taux unique ne suffit pas non plus à définir l'ensemble de la fiscalité : reste à étudier ce que deviennent les cotisations sociales, la TVA et les prestations existantes.
 
 ### Le revenu de la dignité doit-il être le seul revenu garanti ?
 
@@ -286,7 +286,7 @@ La simplification du système ne doit pas faire disparaître ces protections.
 
 C'est une conséquence possible de ce modèle, mais elle mérite un débat à part entière.
 
-Le SMIC protège aujourd'hui les travailleurs. Le revenu de la dignité ne remplace pas automatiquement cette protection : un employeur pourrait proposer une rémunération très basse à quelqu'un qui n'a pas les moyens de négocier. Il faudrait donc déterminer les garanties minimales nécessaires, même avec une plus grande liberté contractuelle.
+Le SMIC protège aujourd'hui les travailleurs. Le revenu de la dignité ne remplace pas automatiquement cette protection : un employeur pourrait proposer une rémunération très basse à quelqu'un qui n'a pas les moyens de négocier. Restent donc à déterminer les garanties minimales nécessaires, même avec une plus grande liberté contractuelle.
 
 ### La liberté de licencier doit-elle être totale ?
 
@@ -309,7 +309,7 @@ Le revenu de la dignité doit-il être entièrement versé en argent, que chacun
 | L'emploi est souvent une nécessité | L'emploi est aussi un choix et un moyen de réalisation |
 | Le progrès technologique menace certains emplois | Le progrès doit permettre de libérer du temps humain |
 
-Il ne s'agit pas de promettre une société sans difficultés, sans inégalités ou sans conflits.
+Il ne s'agit pas de promettre une société sans difficultés, ni inégalités, ni conflits.
 
 Il s'agit de garantir que personne ne tombe sous un seuil de dignité, tout en permettant à ceux qui veulent aller plus loin de le faire.
 
@@ -351,7 +351,7 @@ Chacun contribue selon ses revenus, avec la même proportion, sans multiplier le
 
 ### Faire du progrès une opportunité
 
-L'automatisation et l'intelligence artificielle doivent permettre à l'humanité de produire davantage et de consacrer moins de temps aux tâches nécessaires.
+L'automatisation et l'intelligence artificielle doivent permettre à l'humanité de produire davantage et de consacrer moins de temps aux tâches répétitives du quotidien.
 
 La disparition d'un métier ne doit plus signifier la perte de sa dignité ou de ses moyens de subsistance.
 
@@ -371,7 +371,7 @@ Nous voulons que tout le monde ait le droit de vivre dignement.
 
 Je pose une idée, pas un modèle terminé. Quel taux permet au système de s'autofinancer ? Quel montant pour le revenu de la dignité ? Qui y gagne, qui y perd ?
 
-**Je vous invite à vous aider de l'IA pour modéliser tout cela, tester vos propres hypothèses et chercher les failles.**
+**Je vous invite à utiliser l'IA pour modéliser tout cela, tester vos propres hypothèses et chercher les failles.**
 
 Pour commencer, copiez cette demande dans l'assistant de votre choix, avec le texte de cette page :
 
