@@ -3,7 +3,7 @@ layout: main
 title: "Vivre, et non survivre"
 description: "Garantir la dignité de tous et libérer les ambitions de chacun : une proposition personnelle pour le débat de 2027."
 noindex: true
-comments: true
+pageComments: true
 ---
 
 <div lang="fr" class="prose prose-slate dark:prose-invert max-w-none">
