@@ -13,6 +13,14 @@ pageComments: true
 
 *Texte personnel, sans lien avec un candidat ou un parti. C'est une première version : le financement n'est pas encore chiffré. Rédigé avec l'aide d'une IA à partir de mes idées.*
 
+## De quoi parle-t-on ?
+
+Un **revenu universel** est une somme d'argent versée régulièrement à chaque personne, sans condition de ressources et sans contrepartie. On le garde que l'on travaille ou non.
+
+On le trouve sous d'autres noms : **revenu de base**, **allocation universelle**, **revenu d'existence** ou **revenu citoyen**. Les définitions et les montants varient selon les auteurs, mais l'idée générale est la même.
+
+Dans cette page, j'appelle ma proposition le **revenu de la dignité** : un revenu universel dont le montant doit suffire pour vivre dignement. Quand je parle du « socle », c'est de lui qu'il s'agit.
+
 ## Et si nous prenions le meilleur des deux mondes ?
 
 Je ne cherche pas un compromis entre deux idéologies. Je voudrais prendre deux objectifs généralement opposés dans le débat politique et les rendre compatibles :
@@ -130,7 +138,7 @@ Il reposerait sur trois règles simples.
 
 ### Règle 1 : un revenu de la dignité
 
-Chaque personne bénéficie d'un revenu universel, individuel et inconditionnel. Je l'appelle le **revenu de la dignité**.
+Chaque personne reçoit le **revenu de la dignité** : un revenu universel, individuel et inconditionnel.
 
 Ce revenu doit permettre à chacun de couvrir ses besoins fondamentaux et de ne plus être obligé de lutter quotidiennement pour survivre.
 
@@ -264,7 +272,9 @@ Pour que le projet soit crédible, plusieurs points restent à travailler.
 
 Il faut partir du coût du revenu de la dignité, du nombre de bénéficiaires, des recettes existantes et des dépenses sociales que le dispositif remplacerait.
 
-Un ordre de grandeur : 1 000 € par mois pour [69,1 millions d'habitants](https://www.insee.fr/fr/statistiques/8719824) (Insee, 1er janvier 2026) représentent environ 829 milliards d'euros bruts par an, soit près de 28 % d'un [PIB de 2 991 milliards](https://www.insee.fr/fr/statistiques/8996855) (Insee, 2025).
+Un ordre de grandeur : 1 000 € par mois pour [69,1 millions d'habitants](https://www.insee.fr/fr/statistiques/8719824) (Insee, 1er janvier 2026) représentent environ 829 milliards d'euros bruts par an, soit l'équivalent de 44 % du [revenu disponible des ménages, 1 877 milliards](https://www.insee.fr/fr/statistiques/2830244) (Insee, 2025, chiffre provisoire).
+
+Ce n'est qu'un point de comparaison, pas le taux à appliquer : le revenu disponible est calculé après impôts et comprend déjà des prestations sociales. Le taux dépendra des revenus réellement soumis à la contribution.
 
 Le coût net serait plus bas : il dépend des aides remplacées, de la part déduite des retraites et du montant versé aux enfants.
 
@@ -299,7 +309,7 @@ Le SMIC protège aujourd'hui les travailleurs. Le revenu de la dignité ne rempl
 
 Si perdre son emploi ne signifie plus perdre sa sécurité matérielle, on peut simplifier considérablement les règles de rupture du contrat de travail.
 
-Mais il faut maintenir des protections contre les licenciements discriminatoires, les représailles et les abus. La sécurité de l'individu ne doit pas reposer uniquement sur le revenu universel.
+Mais il faut maintenir des protections contre les licenciements discriminatoires, les représailles et les abus. La sécurité de l'individu ne doit pas reposer uniquement sur le revenu de la dignité.
 
 ### De l'argent, ou aussi des services ?
 
@@ -338,7 +348,7 @@ Nous refusons également une société qui découragerait l'initiative, l'invest
 
 ### Garantir la dignité
 
-Chaque personne bénéficie d'un revenu universel, le revenu de la dignité, lui permettant de vivre sans avoir à lutter pour sa survie.
+Chaque personne bénéficie du revenu de la dignité, qui lui permet de vivre sans avoir à lutter pour sa survie.
 
 Se nourrir, se loger, se soigner et accéder à l'éducation ne doivent plus dépendre exclusivement de la situation professionnelle ou financière de chacun.
 
@@ -374,18 +384,41 @@ Nous voulons que tout le monde ait le droit de vivre dignement.
 
 **L'économie doit être un moyen au service de l'humanité. Elle ne doit pas être une condition à remplir pour avoir le droit d'exister.**
 
-## À vous de jouer : modélisez cette société avec l'IA
+## 8. D'où vient cette idée ?
 
-Je pose une idée, pas un modèle terminé. Quel taux permet au système de s'autofinancer ? Quel montant pour le revenu de la dignité ? Qui y gagne, qui y perd ?
+L'idée est ancienne, et elle a été défendue par des courants très différents.
 
-**Je vous invite à utiliser l'IA pour modéliser tout cela, tester vos propres hypothèses et chercher les failles.**
+- **1516 :** dans *Utopia*, Thomas More imagine une société où chacun a de quoi vivre.
+- **1797 :** Thomas Paine propose dans *Agrarian Justice* de verser [15 livres à chacun à 21 ans, puis 10 livres par an à partir de 50 ans](https://laviedesidees.fr/Comment-financer-le-revenu-universel). La même année, Thomas Spence lui répond dans *The Rights of Infants*.
+- **1962 :** l'économiste libéral Milton Friedman défend un mécanisme voisin, l'impôt négatif : en dessous d'un certain revenu, c'est l'État qui verse de l'argent.
+- **2016 :** en Suisse, une initiative pour un revenu de base inconditionnel est rejetée, avec [23 % de oui](https://swissvotes.ch/vote/601.00).
+- **En France,** l'économiste Marc de Basquiat a chiffré une proposition proche dans sa logique, le LIBER : un montant fixe pour chacun et un taux unique. Il retenait [480 € par mois par adulte et un taux de 23 %](https://laviedesidees.fr/Comment-financer-le-revenu-universel), avec les chiffres de 2016.
 
-Pour commencer, copiez cette demande dans l'assistant de votre choix, avec le texte de cette page :
+Pour les dates de 1516, 1797 et 1962 : [Wikipédia, en anglais](https://en.wikipedia.org/wiki/Universal_basic_income).
+
+### Un pays l'applique-t-il ?
+
+**À ma connaissance, aucun pays ne verse à toute sa population un revenu universel suffisant pour vivre.** Mais il existe des versions partielles et des expériences :
+
+- **Les îles Marshall** versent depuis novembre 2025 [environ 200 dollars par trimestre à chaque citoyen résident, enfants compris](https://www.lowyinstitute.org/the-interpreter/marshall-islands-experiment-universal-basic-income). C'est ce qui s'en rapproche le plus à l'échelle d'un pays, mais le montant est faible et le financement vient surtout d'un accord avec les États-Unis.
+- **L'Alaska** verse depuis 1982 [un dividende annuel à ses résidents](https://en.wikipedia.org/wiki/Alaska_Permanent_Fund), tiré d'un fonds alimenté par les revenus du pétrole et des mines : 1 000 dollars en 2025.
+- **La Mongolie,** de 2010 à 2012, et **l'Iran,** depuis 2010, ont mis en place [des formes partielles de revenu universel](https://en.wikipedia.org/wiki/Universal_basic_income).
+- **La Finlande** a versé 560 € par mois à 2 000 chômeurs en 2017 et 2018. [L'effet sur l'emploi a été faible, mais les bénéficiaires se sentaient mieux](https://stm.fi/en/-/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi).
+
+Ces exemples ne prouvent pas que ma proposition fonctionnerait en France : les montants, la durée ou le financement sont trop différents.
+
+## J'ai besoin d'aide pour modéliser cette proposition
+
+Ce texte pose une idée, pas un modèle terminé. Il reste à calculer le taux qui permet au système de s'autofinancer, le montant possible du revenu de la dignité, et qui y gagnerait ou y perdrait.
+
+L'IA peut aider à faire ce travail, mais je n'ai pas forcément accès aux meilleurs modèles, ni le temps nécessaire. **Si vous avez des compétences en économie, en fiscalité ou en données, ou simplement accès à un bon modèle d'IA, votre aide est la bienvenue.**
+
+Voici une demande qui peut servir de point de départ, à donner à une IA avec le texte de cette page :
 
 > Aide-moi à modéliser cette proposition pour la France : un revenu universel versé à chacun, déduit des retraites, et financé par un taux unique sur les revenus. Pars de données publiques et cite tes sources. Écris un calcul que je peux relire et relancer. Cherche le taux qui équilibre le système pour plusieurs montants, puis montre les gagnants et les perdants selon le revenu et la situation familiale. Indique clairement tes hypothèses, les incertitudes et les arguments contre cette proposition.
 
-Une IA peut se tromper ou inventer des chiffres avec assurance. Demandez-lui un vrai calcul, par exemple avec [OpenFisca](https://openfisca.org), un logiciel libre qui simule les impôts et les aides, et vérifiez les sources.
+Une IA peut se tromper ou inventer des chiffres avec assurance. Mieux vaut lui demander un vrai calcul, par exemple avec [OpenFisca](https://openfisca.org), un logiciel libre qui simule les impôts et les aides, et vérifier les sources.
 
-**Puis partagez vos résultats en commentaire ci-dessous, avec vos hypothèses, même s'ils contredisent cette proposition.** C'est ainsi que l'idée pourra progresser.
+**Vous pouvez partager vos résultats, vos corrections ou vos critiques en commentaire ci-dessous,** même s'ils contredisent cette proposition.
 
 </div>
