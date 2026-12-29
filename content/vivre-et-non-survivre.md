@@ -2,7 +2,6 @@
 layout: main
 title: "Vivre, et non survivre"
 description: "Garantir la dignité de tous et libérer les ambitions de chacun : une proposition personnelle pour le débat de 2027."
-noindex: true
 pageComments: true
 ---
 
@@ -111,7 +110,7 @@ Je pense que oui.
 
 Cela ne signifie pas que tout est immédiatement disponible, ni que les ressources sont illimitées. Il y a des contraintes de personnel, de territoire, de matières premières, d'organisation et d'environnement. Mais nous avons les connaissances et les capacités techniques pour nous donner cet objectif.
 
-Alors pourquoi ne parvenons-nous pas à garantir ces besoins ?
+Alors pourquoi ne parvenons-nous pas à répondre à ces besoins ?
 
 La réponse qui revient systématiquement est : comment financer tout cela ? Et c'est précisément là que je voudrais remettre en question notre raisonnement.
 
@@ -125,7 +124,7 @@ Ce sont pourtant deux problèmes différents.
 
 ## 3. La proposition : prendre le meilleur des deux mondes
 
-Plutôt que d'opposer davantage les modèles économiques, je propose de les faire cohabiter : un modèle hybride qui garantit la sécurité fondamentale de tous tout en libérant les mécanismes de création de richesse.
+Plutôt que de continuer à opposer les modèles économiques, je propose de les faire cohabiter : un modèle hybride qui garantit la sécurité fondamentale de tous tout en libérant les mécanismes de création de richesse.
 
 Il reposerait sur trois règles simples.
 
@@ -202,12 +201,12 @@ Exemple **purement illustratif**, avec un taux de 30 % et un revenu de la dignit
 Ce système aurait plusieurs caractéristiques :
 
 - Le taux de contribution serait identique pour tous.
-- Chaque euro de revenu supplémentaire conserverait la même proportion après contribution.
+- Chacun garderait la même part de chaque euro supplémentaire gagné.
 - Il n'y aurait pas de tranche supérieure avec un taux marginal plus élevé.
-- Les revenus supplémentaires seraient toujours financièrement intéressants.
+- Gagner plus resterait toujours financièrement intéressant.
 - La contribution serait directement liée au financement du socle universel.
 
-Même avec un taux identique, le système complet resterait redistributif. Une personne qui gagne peu reçoit plus qu'elle ne contribue ; une personne qui gagne beaucoup contribue davantage en valeur absolue. Dans cet exemple, l'équilibre se situe autour de 3 333 € par mois.
+Même avec un taux identique, le système complet resterait redistributif. Une personne qui gagne peu reçoit plus qu'elle ne contribue ; une personne qui gagne beaucoup contribue plus qu'elle ne reçoit. Dans cet exemple, l'équilibre se situe autour de 3 333 € par mois.
 
 Il s'agit d'une redistribution fondée sur le versement d'un montant identique à tous, plutôt que sur une augmentation du taux d'imposition avec le revenu.
 
@@ -225,15 +224,15 @@ Dans ce nouveau système, elles auraient toujours intérêt à travailler pour a
 
 - Un emploi ne serait plus une condition de survie.
 - Un salarié pourrait quitter un emploi qui ne lui convient plus.
-- Un travail pénible ou peu attractif devrait proposer une rémunération ou des conditions suffisamment intéressantes pour attirer des candidats.
+- Pour un travail pénible ou peu attractif, l'employeur devrait proposer une rémunération ou des conditions suffisamment intéressantes pour attirer des candidats.
 - Travailler davantage leur permettrait d'augmenter directement leur niveau de vie.
 
 **Pour les entreprises :**
 
 - Les entreprises pourraient adapter plus facilement leurs effectifs à leur activité.
 - Les entrepreneurs pourraient prendre davantage de risques.
-- Les rémunérations pourraient être davantage négociées.
-- La création d'entreprise serait moins risquée pour quelqu'un qui ne risque plus de perdre tous ses moyens de subsistance.
+- Les rémunérations pourraient se négocier plus librement.
+- La création d'entreprise serait moins risquée pour quelqu'un qui est sûr de garder de quoi vivre.
 
 **Pour la société :**
 
@@ -355,13 +354,13 @@ Les salaires doivent permettre à ceux qui travaillent d'améliorer leur niveau 
 
 Nous proposons une contribution proportionnelle aux revenus, fondée sur un taux unique, calculé pour financer le revenu de la dignité et les missions collectives définies par la société.
 
-Chacun contribue selon ses revenus, avec la même proportion, sans multiplier les tranches et les mécanismes complexes.
+Chacun contribue selon ses revenus, dans la même proportion, sans multiplier les tranches et les mécanismes complexes.
 
 ### Faire du progrès une opportunité
 
 L'automatisation et l'intelligence artificielle doivent permettre à l'humanité de produire davantage et de consacrer moins de temps aux tâches répétitives du quotidien.
 
-La disparition d'un métier ne doit plus signifier la perte de sa dignité ou de ses moyens de subsistance.
+La disparition d'un métier ne doit plus signifier, pour ceux qui l'exercent, la perte de leur dignité ou de leurs moyens de subsistance.
 
 ### Notre conviction est simple
 
