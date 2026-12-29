@@ -284,6 +284,10 @@ Il faudra aussi décider si les services universels, comme la santé et l'éduca
 
 L'assiette doit être définie précisément : salaires, revenus indépendants, revenus du capital, loyers, plus-values, etc. Sans cela, les contribuables pourraient simplement déplacer leurs revenus vers les catégories les moins taxées.
 
+**Et les bénéfices des entreprises ?** On pourrait leur appliquer le même taux. Mais il faut éviter de taxer deux fois le même argent : une fois comme bénéfice de l'entreprise, puis une seconde fois comme dividende chez l'actionnaire. Avec un taux de 30 %, sur 100 € de bénéfice entièrement distribué, il resterait 70 € après la première contribution, puis 49 € après la seconde, soit 51 % de prélèvement au total.
+
+Plusieurs pistes sont possibles : ne taxer qu'une seule fois, ou déduire de la contribution de l'actionnaire ce que l'entreprise a déjà payé. Ce point reste à étudier.
+
 Le taux unique ne suffit pas non plus à définir l'ensemble de la fiscalité : reste à étudier ce que deviennent les cotisations sociales, la TVA et les prestations existantes.
 
 ### Le revenu de la dignité doit-il être le seul revenu garanti ?
