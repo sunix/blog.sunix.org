@@ -24,6 +24,7 @@ public class ExcerptExtension {
     private static final Pattern MORE_MARKER = Pattern.compile("<!--\\s*more\\s*-->", Pattern.CASE_INSENSITIVE);
     private static final Pattern HTML_TAG_PATTERN = Pattern.compile("<[^>]+>");
     private static final int MAX_EXCERPT_LENGTH = 500;
+    private static final int MAX_META_DESCRIPTION_LENGTH = 200;
     private static final int MIN_MATCHING_WORDS = 2;  // Reduced from 3 to 2 to handle cases like "why-we-estimate"
     
     // Common stop words to exclude from matching
@@ -49,14 +50,15 @@ public class ExcerptExtension {
      */
     public static String excerpt(Object post) {
         try {
-            // Try to get the URL from the post object
-            String url = getUrl(post);
-            if (url == null || url.isEmpty()) {
-                return "";
+            // Prefer the exact source file, and fall back to matching the URL
+            Path sourcePath = getSourceFile(post);
+            if (sourcePath == null) {
+                String url = getUrl(post);
+                if (url == null || url.isEmpty()) {
+                    return "";
+                }
+                sourcePath = urlToFilePath(url);
             }
-
-            // Convert URL to file path
-            Path sourcePath = urlToFilePath(url);
             if (sourcePath == null || !Files.exists(sourcePath)) {
                 return "";
             }
@@ -77,20 +79,67 @@ public class ExcerptExtension {
             String plainText = stripHtmlTags(html);
             
             // Trim and truncate if needed
-            plainText = plainText.trim();
-            if (plainText.length() > MAX_EXCERPT_LENGTH) {
-                plainText = plainText.substring(0, MAX_EXCERPT_LENGTH);
-                // Find last space to avoid cutting words
-                int lastSpace = plainText.lastIndexOf(' ');
-                if (lastSpace > 0) {
-                    plainText = plainText.substring(0, lastSpace);
-                }
-                plainText += "...";
-            }
-            
-            return plainText;
+            return truncate(plainText.trim(), MAX_EXCERPT_LENGTH);
         } catch (Exception e) {
             // Silently fail and return empty string
+            return "";
+        }
+    }
+
+    /**
+     * Returns the text used in link previews and search results:
+     * the page's own description, else its excerpt, else the fallback.
+     */
+    public static String metaDescription(Object page, String fallback) {
+        String text = callStringMethod(page, "description");
+        if (text.isBlank()) {
+            text = excerpt(page);
+        }
+        if (text.isBlank()) {
+            text = fallback != null ? fallback : "";
+        }
+        return truncate(text.trim(), MAX_META_DESCRIPTION_LENGTH);
+    }
+
+    /**
+     * Shortens the text to the given length without cutting words.
+     */
+    private static String truncate(String text, int maxLength) {
+        if (text.length() <= maxLength) {
+            return text;
+        }
+        String shortened = text.substring(0, maxLength);
+        int lastSpace = shortened.lastIndexOf(' ');
+        if (lastSpace > 0) {
+            shortened = shortened.substring(0, lastSpace);
+        }
+        return shortened + "...";
+    }
+
+    /**
+     * Finds the source file from the page's source path, or null if unavailable.
+     */
+    private static Path getSourceFile(Object post) {
+        String path = callStringMethod(post, "sourcePath");
+        if (path.isEmpty()) {
+            return null;
+        }
+        for (Path candidate : new Path[] { Paths.get("content", path), Paths.get(path) }) {
+            if (Files.isRegularFile(candidate)) {
+                return candidate;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Calls a no-argument method using reflection, returning "" if it is missing or returns null.
+     */
+    private static String callStringMethod(Object target, String name) {
+        try {
+            Object result = target.getClass().getMethod(name).invoke(target);
+            return result != null ? result.toString() : "";
+        } catch (Exception e) {
             return "";
         }
     }

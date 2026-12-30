@@ -169,4 +169,33 @@ public class ExcerptExtractionTest {
         assertFalse(excerpt.contains(">"), "Excerpt should not contain HTML closing tags");
         assertFalse(excerpt.matches(".*<[^>]+>.*"), "Excerpt should not contain any HTML tags");
     }
+
+    /**
+     * Mock page exposing its source path and its own description, like a Roq page.
+     */
+    public record MockPage(String sourcePath, String description) {
+    }
+
+    @Test
+    void testExcerptUsesTheExactSourceFile() {
+        // Both diderot posts have similar names: each must get its own excerpt
+        MockPage partTwo = new MockPage("posts/2026-08-25-building-diderot-part-2.md/index.md", null);
+
+        assertTrue(ExcerptExtension.excerpt(partTwo).startsWith("Second chapter"),
+            "Part 2 should not get the excerpt of part 1");
+    }
+
+    @Test
+    void testMetaDescription() {
+        String postPath = "posts/2026-08-25-building-diderot-part-2.md/index.md";
+
+        assertEquals("Own text", ExcerptExtension.metaDescription(new MockPage(postPath, "Own text"), "Fallback"),
+            "The page's own description comes first");
+        assertTrue(ExcerptExtension.metaDescription(new MockPage(postPath, null), "Fallback").startsWith("Second chapter"),
+            "Then the excerpt");
+        assertEquals("Fallback", ExcerptExtension.metaDescription(new MockPage("missing.md", null), "Fallback"),
+            "Then the fallback");
+        assertTrue(ExcerptExtension.metaDescription(new MockPage("missing.md", "word ".repeat(100)), "").length() <= 203,
+            "Long descriptions should be shortened");
+    }
 }
